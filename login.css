@@ -1,0 +1,129 @@
+
+Ad
+
+
+
+
+
+
+
+
+
+/* LOGIN PAGE */
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    background-color: var(--bg);
+}
+
+.login-image {
+    width: 50%;
+    min-height: 100vh;
+    background-image: linear-gradient(rgba(20, 20, 15, 0.15), rgba(20, 20, 15, 0.15)), url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200");
+    background-size: cover;
+    background-position: center;
+}
+
+.login-content {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px 10%;
+}
+
+.login-logo {
+    color: var(--dark);
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 55px;
+}
+
+.login-logo span {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.login-subtitle {
+    color: var(--accent);
+    font-size: 12px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.login-content h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.login-description {
+    color: #777;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.login-field {
+    margin-bottom: 20px;
+}
+
+.login-field label {
+    display: block;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+.login-field input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #D9CBB8;
+    background-color: white;
+    font-family: inherit;
+}
+
+.login-submit {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background-color: var(--green);
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.login-submit:hover {
+    background-color: var(--accent);
+}
+
+.login-note {
+    margin-top: 18px;
+    color: #777;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.back-home {
+    margin-top: 25px;
+    color: var(--green);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .login-image {
+        display: none;
+    }
+
+    .login-content {
+        width: 100%;
+        padding: 45px 8%;
+    }
+}
